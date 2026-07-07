@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CodeQr/CodeQr.vcxproj" Id="ed8dcc1b-aa56-4d02-b82b-378b7b2b5da9" />
+</Solution>
